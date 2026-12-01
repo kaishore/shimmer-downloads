@@ -4,22 +4,22 @@
 
 Shimmer is a local theme library and wallpaper editor for the Codex desktop app. Sample colors from an image, preview the result in a chat layout, then save your theme locally or export a theme ZIP.
 
-[主页 · Home](https://litianbaowork.github.io/shimmer-downloads/) · [下载与安装](https://litianbaowork.github.io/shimmer-downloads/install.html#chinese) · [Download and install](https://litianbaowork.github.io/shimmer-downloads/install.html#english)
+[主页 · Home](https://kaishore.github.io/shimmer-downloads/) · [下载与安装](https://kaishore.github.io/shimmer-downloads/install.html#chinese) · [Download and install](https://kaishore.github.io/shimmer-downloads/install.html#english)
 
-## 1.7.0 更新 · What’s new
+## 1.7.1 更新 · What’s new
 
-主题库左侧可搜索和选择，右侧显示聊天预览。选中主题即可试调背景透明度，点「应用到 Codex」后切换。背景工坊把壁纸取色、十项颜色和焦点调整放在一起，设置里可以查看正在使用的主题。Windows 导入主题后会选中对应条目。聊天操作、表单焦点、用量进度条和未读标记的对比度也有改善。[完整更新说明](https://github.com/litianbaowork/shimmer-downloads/releases/tag/v1.7.0)
+改善了提问、回复、6.2 思考强度、「聊天 / 工作」切换和 Higgsfield 等插件的文字对比度。macOS 可从主题库直接应用背景并打开 ChatGPT，也可重新应用当前背景。两端都可在「设置 → 运行状态」检查更新，确认后下载并校验安装包。[完整更新说明](https://github.com/kaishore/shimmer-downloads/releases/tag/v1.7.1)
 
-Search the library on the left and preview a theme on the right. Try a wallpaper transparency setting before applying it to Codex. Wallpaper Studio brings image sampling, ten theme colors and focal-point controls together. Settings shows your active theme. On Windows the library selects imported themes for preview. Chat controls, keyboard focus, usage meters and unread indicators are easier to see. [Full release notes](https://github.com/litianbaowork/shimmer-downloads/releases/tag/v1.7.0)
+Improved contrast for chat messages, the 6.2 thinking-effort controls, the Chat / Work switch and embedded apps such as Higgsfield. On macOS, you can apply a wallpaper and open ChatGPT from the library, or reapply the current wallpaper. On both platforms, use Settings → Session to check for updates and confirm a verified download. [Full release notes](https://github.com/kaishore/shimmer-downloads/releases/tag/v1.7.1)
 
 ## 下载 · Downloads
 
-| 平台 · Platform | 系统要求 · Requirements | 1.7.0 |
+| 平台 · Platform | 系统要求 · Requirements | 1.7.1 |
 | --- | --- | --- |
-| macOS | macOS 13+ · Apple Silicon / Intel | [下载 Mac 版 · Download DMG](https://github.com/litianbaowork/shimmer-downloads/releases/download/v1.7.0/Shimmer-v1.7.0.dmg) |
-| Windows | Windows 10+ · x64 | [下载 Windows 版 · Download installer](https://github.com/litianbaowork/shimmer-downloads/releases/download/v1.7.0/Shimmer-Setup-v1.7.0.exe) |
+| macOS | macOS 13+ · Apple Silicon / Intel | [下载 Mac 版 · Download DMG](https://github.com/kaishore/shimmer-downloads/releases/download/v1.7.1/Shimmer-v1.7.1.dmg) |
+| Windows | Windows 10+ · x64 | [下载 Windows 版 · Download installer](https://github.com/kaishore/shimmer-downloads/releases/download/v1.7.1/Shimmer-Setup-v1.7.1.exe) |
 
-可用清单中的 SHA-256 核对下载文件。To verify your download, compare its SHA-256 hash with the entry for the same filename. [SHA256SUMS.txt](https://github.com/litianbaowork/shimmer-downloads/releases/download/v1.7.0/SHA256SUMS.txt)
+可用清单中的 SHA-256 核对下载文件。To verify your download, compare its SHA-256 hash with the entry for the same filename. [SHA256SUMS.txt](https://github.com/kaishore/shimmer-downloads/releases/download/v1.7.1/SHA256SUMS.txt)
 
 ## 安装
 
@@ -43,11 +43,11 @@ Shimmer is based on Codex Dream Skin by [Fei-Away](https://github.com/Fei-Away),
 
 ## Release page maintenance
 
-GitHub Pages publishes the root of `main`. The homepage and installation guide serve both languages as static HTML. Visitors can use the original [Chinese](https://litianbaowork.github.io/shimmer-downloads/#chinese) and [English](https://litianbaowork.github.io/shimmer-downloads/#english) entry points. The homepage download sections use `#download` and `#download-en`. The [installation guide](https://litianbaowork.github.io/shimmer-downloads/install.html) uses `#chinese` and `#english` at the top and `#changelog` and `#changelog-en` for release notes.
+GitHub Pages publishes the root of `main`. The homepage and installation guide serve both languages as static HTML. Visitors can use the original [Chinese](https://kaishore.github.io/shimmer-downloads/#chinese) and [English](https://kaishore.github.io/shimmer-downloads/#english) entry points. The homepage download sections use `#download` and `#download-en`. The [installation guide](https://kaishore.github.io/shimmer-downloads/install.html) uses `#chinese` and `#english` at the top and `#changelog` and `#changelog-en` for release notes.
 
 After a new public release is available:
 
-1. Read the tag, published date, installer filenames and byte counts from the [latest public release](https://github.com/litianbaowork/shimmer-downloads/releases/latest). Use its published assets and notes as the source for supported platforms, signing status and changes.
+1. Read the tag, published date, installer filenames and byte counts from the [latest public release](https://github.com/kaishore/shimmer-downloads/releases/latest). Use its published assets and notes as the source for supported platforms, signing status and changes.
 2. In `index.html` and `install.html`, update both languages together. Link the DMG, Setup EXE and `SHA256SUMS.txt` directly to the same public tag. Each asset must appear once in each language on each page. Update displayed versions and sizes, add the bilingual changelog entry and update this README’s download table and release notes.
 3. Before merging, confirm that the selected tag is still the latest release. Once Pages has built the merged commit, open both language entry points and both changelog anchors. Using an unauthenticated session, download both installers and the checksum manifest. Verify the file sizes against the release and the SHA-256 of each installer against the manifest.
 
