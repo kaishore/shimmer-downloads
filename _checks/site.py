@@ -46,7 +46,7 @@ def chunks(path):
 
 root = Path(__file__).resolve().parents[1]
 pages = {name: Page(root / name) for name in ("index.html", "install.html")}
-release_prefix = "https://github.com/litianbaowork/shimmer-downloads/releases/download/"
+release_prefix = "https://github.com/kaishore/shimmer-downloads/releases/download/"
 packages = []
 for name, page in pages.items():
     for href in page.references:
